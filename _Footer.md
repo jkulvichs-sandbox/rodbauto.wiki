@@ -1,0 +1,2 @@
+**RODB** - Recruit Office DataBase automation tool to boost some recruit offices' actions.  
+**СПБД** - Сборный Пункт База Данных - инструмент для автоматизации, чтобы улучшить некоторые действия на сборном пункте.
